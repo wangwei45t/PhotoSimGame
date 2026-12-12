@@ -1,0 +1,11 @@
+# UE 标准忽略
+Binaries/
+Saved/
+DerivedDataCache/
+Intermediate/
+Build/
+*.uproject.*.local
+*.log
+*.trace
+*.uasset.orig
+*.umap.orig
