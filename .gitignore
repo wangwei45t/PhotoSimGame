@@ -1,4 +1,4 @@
-# UE 标准忽略
+# UE 忽略
 Binaries/
 Saved/
 DerivedDataCache/
@@ -7,5 +7,7 @@ Build/
 *.uproject.*.local
 *.log
 *.trace
-*.uasset.orig
-*.umap.orig
+
+# 外部演员/外部对象缓存（UE 5 外部关卡拆分）
+__ExternalActors__/
+__ExternalObjects__/
